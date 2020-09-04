@@ -30,7 +30,7 @@ The fleet of Windows endpoints you manage are mostly the same, running only a fe
 
 With OpenEDR, you can:
 
-* Uncover poor file-permission configurations & usage patterns to fix before it becomes a breach
-* Use it with free tools like [Timefreeze](http://www.toolwiz.com/lead/toolwiz_time_freeze/) (or [Deep Freeze](https://www.faronics.com/en-uk/products/deep-freeze/enterprise) you have the budget) to secure your networks & reduce remedition time & effort; **roll-back to a clean state automatically or centrally from management UI**
-*  Understand the series of events that led to the incident; eg. users downloading & running stuff counter to usage policies
+* Uncover poor file-permission configurations & usage patterns *to fix before it becomes a breach*
+* Use it with free tools like [Timefreeze](http://www.toolwiz.com/lead/toolwiz_time_freeze/) (or [Deep Freeze](https://www.faronics.com/en-uk/products/deep-freeze/enterprise) you have the budget) to secure your networks & reduce remedition time & effort; *roll-back to a clean state automatically or centrally from management UI*
+*  Understand the series of *events that led to the incident*; eg. users downloading & executing stuff counter to Acceptable-Usage Policies
 
