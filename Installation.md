@@ -7,7 +7,7 @@ OpenEDR consists of 3 main sub-systems:
 
 # Installation Scenarios
 
-A few common installation scenarios are as follows:
+Two common installation scenarios are as follows:
 
 ## Standalone Installation
 
