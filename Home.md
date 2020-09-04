@@ -22,8 +22,6 @@ With OpenEDR, you can:
 * See exactly which are the process sequences that are considered "benign" & frequently occurring but don't tell us much about attacks, *but more importantly, spotting the rarely occurring ones*
 * As pen-testers, most of the file-base payloads will become "obvious" with certain endpoint detection or even blocked; *how would you (& the adversaries) craft Living-off-the-Land techniques to evade?* 
 
-
-
 ## Internet-Kiosk, E-Signature... Networks
 
 The fleet of Windows endpoints you manage are mostly the same, running only a few specific apps. We are in bad times, budgets are tight, cyber-criminal activities heightened & increasing. 
