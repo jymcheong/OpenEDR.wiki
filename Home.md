@@ -20,7 +20,7 @@ With OpenEDR, you can:
 
 * Look at the Windows system at a deeper level, use it to *understand how Windows-network infiltration operates*
 * See exactly which are the process sequences that are considered "benign" & frequently occurring but don't tell us much about attacks, *but more importantly, spotting the rarely occurring ones*
-* As pen-testers, some of the file-base payloads will become "obvious" with certain endpoint detection tool & *improve your trade-craft &/or helping your users develop better detection*
+* As pen-testers, most of the file-base payloads will become "obvious" with certain endpoint detection or even blocked; *how would you (& the adversaries) craft Living-off-the-Land techniques to evade?* 
 
 
 
