@@ -4,9 +4,9 @@
 
 **D** for **Defense** not just Detection:
 
-* Blocks all non-privileged EXE/DLL file-based malware without the need for signatures/ML/AI
-* Uncovers "Living-off-the-Land" offensive techniques through additional data enrichment & analytics
-* Open-source for you to extend & customize! 
+* Block all non-privileged EXE/DLL file-based malware without the need for signatures/ML/AI
+* Uncover "Living-off-the-Land" offensive techniques through additional data enrichment & analytics
+* Open-source for further extension & customizations! 
 
 **I hope to gather a network of users to share Indicators-of-Attack (or IoA) instead of just transient artefacts like IP-addresses/C2-URLs & file-hashes.**
 
@@ -14,13 +14,13 @@
 
 ## Students, IT Professionals & Penetration-Testers
 
-You have working knowledge of computers, networks & even programming with SQL, scripting & so on. You may have heard of the term *EDR* & seen vendors' demos. But most of these tools are still black-boxes & out-of-reach for you.
+You have working knowledge of computers, networks & even programming with SQL, scripting & so on. You may even heard of the term *EDR* & seen vendors' demosm but these tools are still black-boxes & out-of-reach for you.
 
 With OpenEDR, you can:
 
-* Look at the Windows system at a deeper level, use it to understand how client-network infiltration operates
-* See exactly which are the process sequences that are considered "benign" or common, which we often termed as "noise" events because they don't tell us much about attacks
-* As pen-testers, some of the file-base payloads will become "obvious" with certain endpoint detection tool & have to improve your trade-craft to evade
+* Look at the Windows system at a deeper level, use it to *understand how Windows-network infiltration operates*
+* See exactly which are the process sequences that are considered "benign" & frequently occurring but don't tell us much about attacks, *but more importantly, spotting the rarely occurring ones*
+* As pen-testers, some of the file-base payloads will become "obvious" with certain endpoint detection tool & *improve your trade-craft &/or helping your users develop better detection*
 
 
 
