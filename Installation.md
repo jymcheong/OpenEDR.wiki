@@ -40,6 +40,7 @@ Follow through the standalone installation step as it will generate a `.env` tha
 You should see something like:
 
 ```
+...
 Adding root & writer accounts...
 
 OrientDB console v.3.0.33 - Veloce (build 6c2441f8caea107233fc5cf05ecf1458a5fd4d24, branch UNKNOWN) https://www.orientdb.com
