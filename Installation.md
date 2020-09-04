@@ -11,7 +11,7 @@ Two common installation scenarios are as follows:
 
 ## Standalone Installation
 
-For PoC, exploration or further development of OpenEDR. This assumes a **single computer** that could be [Windows Sub-system For Linux](https://docs.docker.com/docker-for-windows/wsl/), Ubuntu or MacOS.
+For PoC, exploration or further development of OpenEDR. This assumes a **single computer** that could be running [Windows Sub-system For Linux](https://docs.docker.com/docker-for-windows/wsl/), Ubuntu or MacOS.
 
 With a sudoer account, install the backend with: 
 
