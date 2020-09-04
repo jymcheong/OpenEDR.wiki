@@ -8,7 +8,7 @@
 * Uncovers "Living-off-the-Land" offensive techniques through additional data enrichment & analytics
 * Open-source for you to extend & customize! 
 
-**I hope we can gather a network of users to share quality Indicators-of-Attack (or IoA) instead of just transient artefacts like IP-addresses/C2-URLs & file-hashes.**
+**I hope to gather a network of users to share quality Indicators-of-Attack (or IoA) instead of just transient artefacts like IP-addresses/C2-URLs & file-hashes.**
 
 # Use-Cases
 
