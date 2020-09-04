@@ -83,7 +83,7 @@ root password: WWeVH9twhZbgwmvR
      ,,:,:,,,,,,,,::.   `        `         ``     .:    :::      :::  :::    
 ```
 
-The root password for `Orientdb:DataFusion` is dynamically generated & never hard-coded for both `root` & `writer` users. The former is used for your database administration & latter account is used by the analytic & frontend controller scripts. 
+The root password for `OrientDB:DataFusion` is dynamically generated & never hard-coded for both `root` & `writer` users. The former is used for your database administration & latter account is used by the analytic & frontend controller scripts. 
 
 For your convenience, there is a helper script to get into OrientDB console under `openEDR/backend/exportScripts/console.sh` 
 
