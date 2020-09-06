@@ -12,7 +12,7 @@ When I was leading a Test-&-Evaluation team, I noticed engineers were very fixat
 
 ### Reusable Mental Model 
 
-This model worked for my Interns to PhD co-worker. All non-privileged file-writes to disk will result to executable-files owned by the current user. The term "Foreign" refers to files not deployed by IT department. File-ownership is something very basic but yet ignored; **if your user can modify programs, so can attackers.** *When it becomes much harder to run arbitrary compile files on a target, then attackers are forced to move on to the next type.*
+This model worked for my Interns to PhD co-worker. All non-privileged file-writes to disk will result to executable-files owned by the current user. The term "Foreign" refers to files not deployed by IT department. File-ownership is something very basic but yet ignored; **if your user can modify programs, so can attackers.** *When it becomes much harder to run arbitrary compile files on a target, attackers are forced to move on to the next type.*
 
  ["Living-off-the-Land" techniques](https://lolbas-project.github.io) are basically abuse of System Tools to achieve certain objectives (eg. establish Command-&-Control [C2] or encrypt victims' files). This type of Code-Execution has gain much traction due to reliability & repeatability across different Windows version. Security controls that block system tools are likely to create much support issues. Most system-admins tend to allow system tools to run unhindered since they are likely to use them for their tasks. 
 
