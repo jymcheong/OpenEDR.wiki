@@ -20,7 +20,7 @@ With OpenEDR, you can:
 
 * Look at the Windows system at a deeper level, use it to *understand how Windows-network infiltration operates*
 * See exactly which are the process sequences that are considered "benign" & frequently occurring but don't tell us much about attacks, *but more importantly, spotting the rarely occurring ones*
-* As pen-testers, have better idea how the offensive flow to better advise your clients.* 
+* As pen-testers, have deeper insights to the offensive methods to better advise your clients.
 
 ## Internet-Kiosk, E-Signature... Networks
 
