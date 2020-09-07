@@ -24,7 +24,7 @@ With OpenEDR, you can:
 
 ## Internet-Kiosk, E-Signature... Networks
 
-The fleet of Windows endpoints you manage are mostly the same, running only a few specific apps. We are in bad times, budgets are tight, cyber-criminal activities heightened & increasing. 
+Typically homogeneous network with hosts running only a few specific apps. Times are bad, budgets are tight. With cyber-criminal activities increasing, the candle is burning at both ends for many.
 
 With OpenEDR, you can:
 
