@@ -24,7 +24,7 @@ With OpenEDR, you can:
 
 ## Internet-Kiosks, Digital-Signage... Networks
 
-Typically homogeneous network with hosts running only a few specific apps. Times are bad, budgets are tight. With cyber-criminal activities increasing, the candle is burning at both ends for many.
+These networks typically homogeneous network with hosts running only a few specific apps.
 
 With OpenEDR, you can:
 
