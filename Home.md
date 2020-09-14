@@ -22,7 +22,7 @@ With OpenEDR, you can:
 * See exactly which are the process sequences that are considered "benign" & frequently occurring but don't tell us much about attacks, *but more importantly, spotting the rarely occurring ones*
 * As pen-testers, have deeper insights to the offensive methods to better advise your clients.
 
-## Internet-Kiosk, E-Signature... Networks
+## Internet-Kiosks, Digital-Signage... Networks
 
 Typically homogeneous network with hosts running only a few specific apps. Times are bad, budgets are tight. With cyber-criminal activities increasing, the candle is burning at both ends for many.
 
