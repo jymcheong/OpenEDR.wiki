@@ -14,21 +14,22 @@
 
 ## Students, IT Professionals & Penetration-Testers
 
-You have working knowledge of computers, networks & even programming with SQL, scripting & so on. You may even heard of the term *EDR* & seen vendors' demos, but these tools are still black-boxes &/or out-of-reach for you.
+You have working knowledge of computers, networks & even programming with SQL, scripting & so on. You may have even encountered the term *EDR* & watched vendors' demos, but these tools are still black-boxes &/or out-of-reach for you.
 
 With OpenEDR, you can:
 
-* Look at the Windows system at a deeper level, use it to *understand how Windows-network infiltration operates*
-* See exactly which are the process sequences that are considered "benign" & frequently occurring but don't tell us much about attacks, *but more importantly, spotting the rarely occurring ones*
+* Visualize what "normal" processes look like in Windows under the hood
+* Realize that "normal" will occur in high-frequency
+* Capture data & create custom queries (eg. which are the processes talks outbound to the Internet) 
 * As pen-testers, have deeper insights to the offensive methods to better advise your clients.
 
 ## Internet-Kiosks, Digital-Signage... Networks
 
-These networks typically homogeneous network with hosts running only a few specific apps.
+These homogeneous networks of endpoints running only a few apps.
 
 With OpenEDR, you can:
 
-* Uncover poor file-permission configurations & usage patterns *to fix before it becomes a breach*
-* Use it with free tools like [Timefreeze](http://www.toolwiz.com/lead/toolwiz_time_freeze/) (or [Deep Freeze](https://www.faronics.com/en-uk/products/deep-freeze/enterprise) you have the budget) to secure your networks & reduce remedition time & effort; *roll-back to a clean state automatically or centrally from management UI*
+* Uncover poor file-permission configurations & usage *to fix before it becomes a breach*
+* Use together with free tools like [Timefreeze](http://www.toolwiz.com/lead/toolwiz_time_freeze/) to reduce remedition time & effort; *roll-back to a clean state automatically*
 *  Understand the series of *events that led to the incident*; eg. users downloading & executing stuff counter to Acceptable-Usage Policies
 
