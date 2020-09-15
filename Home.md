@@ -14,14 +14,14 @@
 
 ## Students, IT Professionals & Penetration-Testers
 
-You have working knowledge of computers, networks & even programming with SQL, scripting & so on. You may have even encountered the term *EDR* & watched vendors' demos, but these tools are still black-boxes &/or out-of-reach for you.
+You have working knowledge of computers, networking, SQL, programming/scripting & so on. You may have even encountered the term *EDR* & watched vendors' demos, but these tools are still black-boxes &/or out-of-reach for you.
 
-With OpenEDR, you can:
+With OpenEDR, you can get started to:
 
 * Visualize what "normal" processes look like in Windows under the hood
 * Realize that "normal" will occur in high-frequency
 * Capture data & create custom queries (eg. which are the processes talks outbound to the Internet) 
-* As pen-testers, have deeper insights to the offensive methods to better advise your clients.
+* Observe offensive methods to better advise your clients as pen-testers.
 
 ## Internet-Kiosks, Digital-Signage... Networks
 
