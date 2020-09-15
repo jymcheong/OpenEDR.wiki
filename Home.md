@@ -5,7 +5,7 @@
 **D** for **Defense** not just Detection:
 
 * Block all non-privileged EXE/DLL file-based malware without the need for signatures/ML/AI
-* Uncover "Living-off-the-Land" offensive techniques through additional data enrichment & analytics
+* Uncover "Living-off-the-Land" offensive techniques without huge & complex backend resources
 * Open-source for further extension & customizations! 
 
 **I hope to gather a network of users to share Indicators-of-Attack (or IoA) instead of just transient artefacts like IP-addresses/C2-URLs & file-hashes.**
