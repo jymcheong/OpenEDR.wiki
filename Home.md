@@ -31,5 +31,5 @@ With OpenEDR, you can:
 
 * Uncover poor file-permission configurations & usage *to fix before it becomes a breach*
 * Use together with free tools like [Timefreeze](http://www.toolwiz.com/lead/toolwiz_time_freeze/) to reduce remedition time & effort; *roll-back to a clean state automatically*
-*  Understand the series of *events that led to the incident*; eg. users downloading & executing stuff counter to Acceptable-Usage Policies
+*  Understand the series of *events leading to an incident*; eg. narrow down "Patient/Victim Zero"
 
