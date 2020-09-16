@@ -18,8 +18,7 @@ You have working knowledge of computers, networking, SQL, programming/scripting 
 
 With OpenEDR, you can get started to:
 
-* Visualize what "normal" processes look like in Windows under the hood
-* Realize that "normal" tend to occur frequently
+* Visualize the difference between benign vs malicious Code-Execution
 * Capture data & create custom queries (eg. which are the processes talks outbound to the Internet) 
 * Observe offensive methods to better advise your clients as pen-testers.
 
