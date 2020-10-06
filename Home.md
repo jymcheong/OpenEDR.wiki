@@ -5,6 +5,7 @@
 **D** for **Defense** not just Detection:
 
 * Block all non-privileged EXE/DLL file-based malware without the need for signatures/ML/AI
+* Deny often used "Fileless" delivery methods without steep learning-curve
 * Uncover "Living-off-the-Land" offensive techniques without huge & complex backend resources
 * Open-source for further extension & customizations! 
 
