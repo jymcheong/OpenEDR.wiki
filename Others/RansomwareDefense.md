@@ -32,7 +32,7 @@ The exception is delivering via RDP (or any other vulnerable service) ports foun
 
 Even for local-admin accounts. Few will `run-as Admin` for Browsers, MS-Word, Outlook... on a daily basis ;)
 
->Malware tend to write more files for further execution & persistence. The files written by a non-privileged process however, will always be owned by the current-user .
+>Malware tend to write more files for further execution & persistence. Files written by a non-privileged process will always be owned by the current-user .
 
 Which is why Ransomware does not need privileged-rights to encrypt all files that belong to the users!
 
