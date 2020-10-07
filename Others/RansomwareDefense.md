@@ -18,7 +18,7 @@ There are many variants of Ransomware but most of them have common characteristi
 
 ## Most Ransomware are delivered to victims directly
 The exception is delivering via RDP (or any other vulnerable service) ports found on the Internet as a means to infiltrate & spread within the affected internal networks. 
->Threat-actors want the victims to pay-up. 
+>Threat-actors want victims to pay-up. 
 
 ## More damage for Local-Administrator accounts 
 
