@@ -46,7 +46,7 @@ It may seem like a complex thing to **limit at process-level** but actually *it 
 
 ![proxy4SandboxOnly](img/proxy4SandboxOnly.png)
 
-For this simple test, `192.168.2.5:8000` can thought of as the web-proxy such that we can use the Internet within the SandBox but other host-processes cannot reach the Internet.
+For this simple test, I used `192.168.2.5:8000` as equivalent of a web-proxy, such that we can use the Internet within the SandBox but other host-processes cannot reach the Internet.
 
 > Code-Execution may succeed in escaping the SandBox but establishing C2 with other process other than WindowsSandbox/Client.exe is unlikely due to this single host firewall rule. 
 
