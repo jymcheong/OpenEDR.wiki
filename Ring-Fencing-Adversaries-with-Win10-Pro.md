@@ -28,7 +28,7 @@ So instead, let's:
 * deploy SandBox centrally (eg. [using SCCM](http://www.systanddeploy.com/2019/06/deploy-windows-sandbox-through-sccm-for.html))
 * run as [Standard-User](http://www.systanddeploy.com/2019/06/running-windows-sandbox-as-standard-user.html)
 * create [a WSB configuration file](https://d3v.one/safe-browsing-with-the-windows-sandbox/) that will launch a SandBox instance that in turn auto-launch a browser when double-clicked
-* map a host-folder if you allow downloads to be saved to host
+* map a host-folder into the SandBox if downloads are allowed to save to host
 
 Each WSB file is like a shortcut that can [define different configurations](https://techcommunity.microsoft.com/t5/windows-kernel-internals/windows-sandbox-config-files/ba-p/354902) for launching SandBoxes for different use-cases. 
 
