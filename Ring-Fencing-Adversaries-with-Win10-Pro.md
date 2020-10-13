@@ -2,7 +2,7 @@ My earlier entries discussed how OpenEDR can help you [stop Ransomware](https://
 
 | What                                         | Why                                                          |
 | -------------------------------------------- | ------------------------------------------------------------ |
-| Sandbox feature within Win-10 Pro (& beyond) | Most malicious Code-Execution techniques become irrelevant, only concerned with advance Sandbox-Escape. |
+| Sandbox feature within Win-10 Pro (& beyond) | Most malicious Code-Execution techniques & usual trickery for users become irrelevant, only concerned with advance Sandbox-Escape. |
 | Host-process-level firewall rules            | Network-based Command-&-Control (or C2) will be disrupted even when escaped from sandbox. |
 | OpenEDR                                      | Increase attack-effort with executable-file-based or abuse of system tools/features as with Living-off-the-Land offensive techniques for free.<br>Detect evasive techniques without rules. |
 | Deception                                    | Divert adversaries away from the real-assets. Reliable detection without chasing detection rules/signatures. |
@@ -11,9 +11,9 @@ Let's look at the features with respect to the problems & compare:
 
 ![ringFenceCompare](img/ringFenceCompare.png)
 
-> **Defenders have to get it right all the time but attackers just have to get in once...**
+> **Defenders & users have to get it right all the time but attackers just have to get in once...**
 
-To improve your defensive-posture, it is important to disrupt a wide-range of offensive techniques but maintain usability. 
+To improve your defensive-posture, it is important to disrupt a wide-range of offensive techniques while maintaining usability. 
 
 # How...
 
@@ -34,7 +34,7 @@ Each WSB file is like a shortcut that can [define different configurations](http
 
 ### SandBoxes are obvious to attackers
 
-Unlike the earlier article on [Deceptive Internet Kiosk](https://github.com/jymcheong/OpenEDRclient/issues/8) that fakes a Malware-Analysis Sandbox to deter, *an attacker that somehow get into a Win10 SandBox will easily figure it out  since there is only ONE user named* `WDAGUtilityAccount` within the Sandbox using native tool `whoami.exe`!
+Unlike [Deceptive Internet Kiosk](https://github.com/jymcheong/OpenEDRclient/issues/8) that fakes a Malware-Analysis Sandbox to deter, *an attacker that somehow get into a Win10 SandBox will easily figure it out  since there is only ONE user named* `WDAGUtilityAccount` within the Sandbox using native tool `whoami.exe`!
 
 > It is either attacker knows how to break out of the SandBox or NOT. There are 3 scenarios: (1) Quit, (2) Continue in the Sandbox zone or (3) Break out of SandBox. If one don't have such skill, most likely s/he will leave because SandBox contents are transient since users cannot save anything. 
 
@@ -71,7 +71,7 @@ So far, everything is based on configuration of EXISTING mechanisms together wit
 
 *Your last line of defense should not depend on writing rules to figure out what you don't know* because if attackers managed to get this far, it means most of your conventional-detection-rules/sensors would have failed you. It's also safe to assume such Threat-Actors have the ability to disarm most host agents. 
 
-> Even if you can't see their activities on the host, there's no running away from activities on the network that will give them away...
+> Even if you can't see their activities on the host, there's no running away from activities on the network that will give them away because "normal" users tend to use the network in a predictable manner!
 
 *OpenEDR value-adds by enriching [fore/background attributes to processes](fore/background attributes to processes) such that analysts can quickly ascertain & discern covert activities from users' deliberate actions.*
 
