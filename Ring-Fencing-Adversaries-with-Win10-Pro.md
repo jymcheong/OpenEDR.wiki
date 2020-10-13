@@ -1,5 +1,3 @@
-# Ring-Fencing Adversaries with Win10 Pro
-
 My earlier entries discussed how OpenEDR can help you [stop Ransomware](https://github.com/jymcheong/OpenEDR/issues/9) & use deception within a fleet of purpose-built [Window kiosks that can auto-recover](https://github.com/jymcheong/OpenEDRclient/issues/8) upon reboot. This entry adapts from the earlier ones such that it can be used in a non-kiosks environment, like a typical office that connects to the Internet.
 
 | What                                         | Why                                                          |
