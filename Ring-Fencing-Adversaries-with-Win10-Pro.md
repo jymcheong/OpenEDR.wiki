@@ -13,9 +13,11 @@ Let's look at the features with respect to the problems & compare:
 
 > **Defenders have to get it right all the time but attackers just have to get in once...**
 
+To improve your defensive-posture, it is important to disrupt a wide-range of offensive techniques but maintain usability. 
+
 # How...
 
-To improve your defensive-posture, it is important to disrupt a wide-range of offensive techniques but maintain usability. Let's look at how... 
+Let's look at how to use... 
 
 ## Windows 10 Pro SandBox
 
