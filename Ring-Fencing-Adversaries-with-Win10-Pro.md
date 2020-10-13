@@ -67,11 +67,11 @@ So far, everything is based on configuration of EXISTING mechanisms together wit
 
 ## Network Layer Deception 
 
-*Your last line of defense should not depend on writing rules to figure out what you don't know* because if attackers managed to get this far, it means most of your conventional-detection-rules/sensors have failed you & it's also safe to assume even host agents are disarmed. 
+*Your last line of defense should not depend on writing rules to figure out what you don't know* because if attackers managed to get this far, it means most of your conventional-detection-rules/sensors would have failed you. It's also safe to assume such Threat-Actors have the ability to disarm most host agents. 
 
 > Even if you can't see their activities on the host, there's no running away from activities on the network that will give them away...
 
-*OpenEDR value-adds by enriching [fore/background attributes to processes](fore/background attributes to processes) such that analysts can quickly ascertain covert activities from users' deliberate actions.*
+*OpenEDR value-adds by enriching [fore/background attributes to processes](fore/background attributes to processes) such that analysts can quickly ascertain & discern covert activities from users' deliberate actions.*
 
 # References
 
