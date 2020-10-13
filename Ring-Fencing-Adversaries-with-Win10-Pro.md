@@ -36,7 +36,7 @@ Each WSB file is like a shortcut that can [define different configurations](http
 
 Unlike [Deceptive Internet Kiosk](https://github.com/jymcheong/OpenEDRclient/issues/8) that fakes a Malware-Analysis Sandbox to deter, *an attacker that somehow get into a Win10 SandBox will easily figure it out  since there is only ONE user named* `WDAGUtilityAccount` within the Sandbox using native tool `whoami.exe`!
 
-> It is either attacker knows how to break out of the SandBox or NOT. There are 3 scenarios: (1) Quit, (2) Continue in the Sandbox zone or (3) Break out of SandBox. If one don't have such skill, most likely s/he will leave because SandBox contents are transient since users cannot save anything. 
+> It is either attacker knows how to break out of the SandBox or NOT. There are 3 scenarios: (1) Quit, (2) Continue in the Sandbox zone or (3) Break out of SandBox. If one don't have such skill, most likely s/he will leave because SandBox contents are transient since users cannot save anything. Attackers have short-time to decide because once SandBox is closed, the C2 session is gone!
 
 But let's say the Threat Actor is really skilled, breaks out of Sandbox or tricks user to run something within the host, what's next?
 
