@@ -73,7 +73,7 @@ So far, everything is based on configuration of EXISTING mechanisms together wit
 
 > Even if you can't see their activities on the host, there's no running away from activities on the network that will give them away because "normal" users tend to use the network in a predictable manner!
 
-*OpenEDR value-adds by enriching [fore/background attributes to processes](https://github.com/jymcheong/OpenEDR/wiki/2.-Profiling-&-Threat-Hunting) such that analysts can quickly ascertain & discern covert activities from users' deliberate actions.*
+*OpenEDR value-adds by providing [fore/background attributes to processes](https://github.com/jymcheong/OpenEDR/wiki/2.-Profiling-&-Threat-Hunting) such that analysts can quickly ascertain & discern covert activities from users' deliberate actions.*
 
 # References
 
