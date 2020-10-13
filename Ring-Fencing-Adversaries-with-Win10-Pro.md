@@ -48,7 +48,7 @@ It may seem like a complex thing to **limit at process-level** but actually *it 
 
 For this simple test, `192.168.2.5:8000` can thought of as the web-proxy such that we can use the Internet within the SandBox but other processes within the host of the SandBox cannot reach the Internet.
 
-> Even if somehow Code-Execution succeed in escaping the SandBox, establishing C2 with other process other than WindowsSandbox/Client.exe is unlikely with this single host firewall rule. 
+> Code-Execution may succeed in escaping the SandBox but establishing C2 with other process other than WindowsSandbox/Client.exe is unlikely due to this single host firewall rule. 
 
 **By simply using these two approaches together, it makes a variety of malware & offensive techniques irrelevant but users still get to use the Internet!**
 
