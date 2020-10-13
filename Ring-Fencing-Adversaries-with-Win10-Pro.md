@@ -1,7 +1,7 @@
 My earlier entries discussed how OpenEDR can help you [stop Ransomware](https://github.com/jymcheong/OpenEDR/issues/9) & use deception within a fleet of purpose-built [Window kiosks that can auto-recover](https://github.com/jymcheong/OpenEDRclient/issues/8) upon reboot. This entry adapts from the earlier ones such that *containment* can be used in a non-kiosks environment, like a typical office that connects to the Internet.
 
 | What                                         | Why                                                          |
-| -------------------------------------------- | ------------------------------------------------------------ |
+| :------------------------------------------- | :----------------------------------------------------------- |
 | Sandbox feature within Win-10 Pro (& beyond) | Most malicious Code-Execution techniques & usual trickery for users become irrelevant, only concerned with Sandbox-Escape. |
 | Host-process-level firewall rules            | Network-based Command-&-Control (or C2) will be disrupted even when escaped from sandbox. |
 | OpenEDR                                      | Increase attack-effort with executable-file-based or abuse of system tools/features as with Living-off-the-Land offensive techniques for free.<br>Detect evasive techniques without rules. |
