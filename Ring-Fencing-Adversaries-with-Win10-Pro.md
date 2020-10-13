@@ -11,7 +11,7 @@ Let's look at the features with respect to the problems & compare:
 
 ![ringFenceCompare](img/ringFenceCompare.png)
 
-> Defenders have to get it right all the time but Attackers just have to get in once...
+> **Defenders have to get it right all the time but attackers just have to get in once...**
 
 # How...
 
@@ -30,13 +30,13 @@ So instead, let's:
 
 Each WSB file is like a shortcut that can [define different configurations](https://techcommunity.microsoft.com/t5/windows-kernel-internals/windows-sandbox-config-files/ba-p/354902) for launch SandBoxes for different use-cases. 
 
-### It's so obvious that it's pointless for Host-layer Deception
+### SandBoxes are obvious to attackers
 
-Unlike the earlier article on [Deceptive Internet Kiosk](https://github.com/jymcheong/OpenEDRclient/issues/8), *an attacker that somehow get into a Win10 SandBox will easily figure it out since there is only ONE user named* `WDAGUtilityAccount` within the Sandbox!
+Unlike the earlier article on [Deceptive Internet Kiosk](https://github.com/jymcheong/OpenEDRclient/issues/8) that fakes a Malware-Analysis Sandbox to deter, *an attacker that somehow get into a Win10 SandBox will easily figure it out  since there is only ONE user named* `WDAGUtilityAccount` within the Sandbox using native tool `whoami.exe`!
 
-> It is either attacker knows how to break out of the SandBox or NOT. There are 3 scenarios: (1) Quit, (2) Continue in the Sandbox zone or (3) Break out of SandBox. If one don't have such skill, most likely s/he will leave because SandBox content is transient & users cannot save anything. 
+> It is either attacker knows how to break out of the SandBox or NOT. There are 3 scenarios: (1) Quit, (2) Continue in the Sandbox zone or (3) Break out of SandBox. If one don't have such skill, most likely s/he will leave because SandBox contents are transient since users cannot save anything. 
 
-But let's say the Threat Actor is really skilled, breaks out of Sandbox, what's next?
+But let's say the Threat Actor is really skilled, breaks out of Sandbox or tricks user to run something within the host, what's next?
 
 ## Host Firewall Rule
 
@@ -48,19 +48,30 @@ For this simple test, `192.168.2.5:8000` can thought of as the web-proxy such th
 
 > Even if somehow Code-Execution succeed in escaping the SandBox, establishing C2 with other process other than WindowsSandbox/Client.exe is unlikely with this single host firewall rule. 
 
+**By simply using these two approaches together, it makes a variety of malware & offensive techniques irrelevant but users still get to use the Internet!**
+
 ## OpenEDR Host Defense
 
 The installation steps are found @ https://github.com/jymcheong/OpenEDR/wiki/0.-Installation 
 
-Let's say we allow downloading of files into mapped folder & the web-proxy is so badly configured that it doesn't even block executable files & scripts. 
+Let's say we allow downloading of files into mapped folder & the web-proxy is so badly configured that it doesn't even block executable files & scripts. What's next after breaking out of SandBox?
 
-TBC
+| Possible Next-move for Attackers                             | Mitigation                                                   |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Download more files into Sandbox mapped folder, trick users to launch | * EXE/DLL files denied by OpenEDR during file-writes<br>* Office-Macros stripped & scripts are viewed instead of launched<br>* Even if `keepMacro` is enabled, child-processes from MS-Office apps are blocked either by Win10 ASR rules (pre-execute) or OpenEDR (post-execute) |
+| Go fileless & inject into other Processes                    | * Hardware-based virtualization isolates SandBox from host<br>* Even if somehow successful, host-processes cannot reach the Internet due to firewall rule thus no C2 |
 
-## Deception 
+> Attack-factor is MUCH higher than typical office network that allows attackers to use compromised host as a pivot...
 
-TBC
+So far, everything is based on configuration of EXISTING mechanisms together with free OpenEDR! 
 
+## Network Layer Deception 
 
+*Your last line of defense should not depend on writing rules to figure out what you don't know* because if attackers managed to get this far, it means most of your conventional-detection-rules/sensors have failed you & it's also safe to assume even host agents are disarmed. 
+
+> Even if you can't see their activities on the host, there's no running away from activities on the network that will give them away...
+
+*OpenEDR value-adds by enriching [fore/background attributes to processes](fore/background attributes to processes) such that analysts can quickly ascertain covert activities from users' deliberate actions.*
 
 # References
 
