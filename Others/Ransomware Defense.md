@@ -13,7 +13,7 @@ There are many variants of Ransomware but most of them have common characteristi
 |          Objectives          | Offensive Methods                                            |
 | :--------------------------: | ------------------------------------------------------------ |
 |       Payload Delivery       | Malicious email attachments &/or landing-web-pages, Mal-Ads, **R**emote **D**esktop **P**rotocol, USB drives... |
-|    Initial Code-Execution    | Office-Macros (attachments), Exploit-Kits (usually malicious web links), Scripting to *Execute-After-Write*, DLL injections |
+|    Initial Code-Execution    | Office-Macros (attachments), Exploit-Kits (malicious web links), Scripting to *Execute-After-Write*, DLL injections |
 | Install Persistence/Backdoor | Modify startup shortcut links (LNK files) & registry-settings, [Living-off-the-Land techniques that abuse system-features/tools](https://lolbas-project.github.io) to persist after reboot |
 
 ## Most Ransomware are delivered to victims directly
