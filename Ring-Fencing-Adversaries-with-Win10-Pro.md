@@ -30,7 +30,7 @@ So instead, let's:
 * create [a WSB configuration file](https://d3v.one/safe-browsing-with-the-windows-sandbox/) that will launch a SandBox instance that in turn auto-launch a browser when double-clicked
 * map a host-folder if you allow downloads to be saved to host
 
-Each WSB file is like a shortcut that can [define different configurations](https://techcommunity.microsoft.com/t5/windows-kernel-internals/windows-sandbox-config-files/ba-p/354902) for launch SandBoxes for different use-cases. 
+Each WSB file is like a shortcut that can [define different configurations](https://techcommunity.microsoft.com/t5/windows-kernel-internals/windows-sandbox-config-files/ba-p/354902) for launching SandBoxes for different use-cases. 
 
 ### SandBoxes are obvious to attackers
 
