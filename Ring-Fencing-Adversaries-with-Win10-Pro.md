@@ -60,7 +60,7 @@ Let's say we allow downloading of files into mapped folder & the web-proxy is so
 
 | Possible Next-move for Attackers                             | Mitigation                                                   |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Download more files into Sandbox mapped folder, trick users to launch | * EXE/DLL files denied by OpenEDR during file-writes<br>* Office-Macros stripped & scripts are viewed instead of launched<br>* Even if `keepMacro` is enabled, child-processes from MS-Office apps are blocked either by Win10 ASR rules (pre-execute) or OpenEDR (post-execute) |
+| Download more files into Sandbox mapped folder, trick users to launch | * EXE/DLL files denied by OpenEDR after file-writes<br>* Office-Macros stripped & scripts are viewed instead of launched<br>* Even if `keepMacro` is enabled, child-processes from MS-Office apps are blocked either by Win10 ASR rules (pre-execute) or OpenEDR (post-execute) |
 | Go fileless & inject into other Processes                    | * Hardware-based virtualization isolates SandBox from host<br>* Even if somehow successful, host-processes cannot reach the Internet due to firewall rule thus no C2 |
 
 > Attack-factor is MUCH higher than typical office network that allows attackers to use compromised host as a pivot...
