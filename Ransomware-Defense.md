@@ -54,5 +54,5 @@ Code-Execution boils down to **Executable-File-Based & "File-less"** , without w
 
 # What's Next?
 
-* Next up, how to configure *auto-recover* endpoints with OpenEDR?
+* Next up, how to configure *auto-recover* [endpoints with OpenEDR](https://github.com/jymcheong/OpenEDRclient/issues/8)?
 
