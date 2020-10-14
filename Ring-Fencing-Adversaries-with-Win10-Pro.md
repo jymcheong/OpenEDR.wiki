@@ -21,7 +21,7 @@ Let's look at how to use...
 
 ## Windows 10 Pro SandBox
 
-The original use-case for the SandBox is to allow administrators to test programs safely. Using an administrator account on a terminal connected Internet is a really bad idea. 
+The original use-case is for administrators to test programs safely. Using an administrator account on a terminal connected Internet is a really bad idea. 
 
 So instead, let's:
 
