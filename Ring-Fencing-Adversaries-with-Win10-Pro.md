@@ -56,7 +56,7 @@ For this simple test, I used `192.168.2.5:8000` as equivalent of a web-proxy, su
 
 The installation steps are found @ https://github.com/jymcheong/OpenEDR/wiki/0.-Installation 
 
-Let's say we allow downloading of files into mapped folder & the web-proxy is so badly configured that it doesn't even block executable files & scripts. What's next after breaking out of SandBox?
+Let's say downloading of files into mapped folder is allowed & web-proxy is so badly configured that it doesn't even block executable files & scripts. What's next after breaking out of SandBox?
 
 | Possible Next-move for Attackers                             | Mitigation                                                   |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
