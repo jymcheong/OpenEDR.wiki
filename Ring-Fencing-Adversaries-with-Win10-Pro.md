@@ -34,7 +34,7 @@ Each WSB file is like a shortcut that can [define different configurations](http
 
 ### SandBoxes are obvious to attackers
 
-Unlike [Deceptive Internet Kiosk](https://github.com/jymcheong/OpenEDRclient/issues/8) that fakes a Malware-Analysis Sandbox to deter, *an attacker that somehow get into a Win10 SandBox will easily figure it out  since there is only ONE user named* `WDAGUtilityAccount` within the Sandbox, by using a native tool `whoami.exe`!
+Unlike [Deceptive Internet Kiosk](https://github.com/jymcheong/OpenEDRclient/issues/8) that fakes a Malware-Analysis Sandbox to deter, *an attacker that somehow get into a Win10 SandBox can easily figure it out since there is only ONE user named* `WDAGUtilityAccount`. Simply with a native tool: `whoami.exe`!
 
 > It is either attacker knows how to break out of the SandBox or NOT. When they realized they are in a Win10 Sandbox: (1) Quit, (2) Continue in the Sandbox or (3) Break out of SandBox. For the low-skilled, makes more sense to leave because SandBox contents are transient. There's only a short-time to decide because once it is closed, the C2 session is gone!
 
