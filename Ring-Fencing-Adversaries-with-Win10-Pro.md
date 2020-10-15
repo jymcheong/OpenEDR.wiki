@@ -81,3 +81,4 @@ So far, everything is based on configuration of EXISTING mechanisms together wit
 * http://www.systanddeploy.com/2019/06/deploy-windows-sandbox-through-sccm-for.html
 * https://d3v.one/safe-browsing-with-the-windows-sandbox/
 * https://techcommunity.microsoft.com/t5/windows-kernel-internals/windows-sandbox-config-files/ba-p/354902
+
