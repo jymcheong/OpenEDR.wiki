@@ -3,7 +3,7 @@ My earlier entries discussed how OpenEDR can help you [stop Ransomware](https://
 | What                                         | Why                                                          |
 | :------------------------------------------- | :----------------------------------------------------------- |
 | Sandbox feature within Win-10 Pro (& beyond) | Most malicious Code-Execution techniques & usual trickery for users become irrelevant, only concerned with Sandbox-Escape (subscribe to "Intelligence" for such techniques instead of random news). |
-| Host-process-level firewall rules            | Network-based Command-&-Control (or C2) will be disrupted even when escaped from sandbox. |
+| Host-process-level firewall rules            | Network-based Command-&-Control (or C2) will be disrupted even when malicious Code-Execution occurs within the host (out of the sandbox). |
 | OpenEDR                                      | Blocks executable-file-based & abuse of system tools/features as with Living-off-the-Land offensive techniques for free.<br>Detect evasive techniques without rules. |
 | Deception                                    | Divert adversaries away from the real-assets. Reliable detection without chasing detection rules/signatures. |
 
