@@ -50,7 +50,7 @@ For this simple test, I used `192.168.2.5:8000` as equivalent of a web-proxy, su
 
 > Code-Execution may succeed in escaping the SandBox but establishing C2 with other process other than WindowsSandbox/Client.exe is unlikely due to this single host firewall rule. 
 
-**By simply using these two approaches together, it makes a variety of malware & offensive techniques irrelevant but users still get to use the Internet!**
+**By combining these two native security features together, we increased attack-factor without a budget that requires robbing a bank. A variety of malware, whether commodity or customized & offensive techniques become irrelevant but users still get to use the Internet!**
 
 ## OpenEDR Host Defense
 
