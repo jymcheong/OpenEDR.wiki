@@ -17,7 +17,7 @@ There are many variants of Ransomware but most of them have common characteristi
 | Install Persistence/Backdoor | Modify startup shortcut links (LNK files) & registry-settings, [Living-off-the-Land techniques that abuse system-features/tools](https://lolbas-project.github.io) to persist after reboot |
 
 ## Most Ransomware are delivered to victims directly
-The exception is delivering via RDP (or any other vulnerable service) ports found on the Internet as a means to infiltrate & spread within the affected internal networks. 
+The exception is delivering via RDP (or any other vulnerable services) ports found on the Internet as a means to infiltrate & spread within the affected internal networks. 
 >Threat-actors want victims to pay-up. 
 
 ## More damage for Local-Administrator accounts 
