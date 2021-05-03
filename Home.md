@@ -29,7 +29,7 @@ These homogeneous networks of endpoints running only a few apps.
 
 With OpenEDR, you can:
 
-* Uncover poor file-permission configurations & usage *to fix before it becomes a breach*
+* Uncover poor file-permission/ownership & usage *to fix before it become a problem.*
 * Use together with free tools like [Timefreeze](http://www.toolwiz.com/lead/toolwiz_time_freeze/) to reduce remedition time & effort; *roll-back to a clean state automatically*
 *  Understand the series of *events leading to an incident*; eg. narrow down "Patient/Victim Zero"
 
