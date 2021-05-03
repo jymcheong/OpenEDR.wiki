@@ -15,7 +15,7 @@
 
 ## Students, IT Professionals & Penetration-Testers
 
-You have working knowledge of computers, networking, SQL, programming/scripting & so on. You may have even encountered the term *EDR* & watched vendors' demos, but these tools are still black-boxes &/or out-of-reach for you.
+You have working knowledge of computers, networking, SQL, programming/scripting & so on. You may have even encountered the term *EDR* & watched vendors' demos, but these tools are still black-boxes or out-of-reach for you.
 
 With OpenEDR, you can get started to:
 
